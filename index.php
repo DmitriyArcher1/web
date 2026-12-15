@@ -46,9 +46,9 @@
 	</style>
 </head>
 <body>
-	<h1>Лабораторные работы</h1>
-	<h3>Web-программирование</h3>
-	<h4>Выберите лабораторную работу и просмотрите её</h4>
+	<h1 class="title__lab">Лабораторные работы</h1>
+	<h3 class="second-title__lab">Web-программирование</h3>
+	<h4 class="third-title__lab">Выберите лабораторную работу и просмотрите её</h4>
 	<div class="labs">
 		<a class="lab-card" href="lab1/index.php">
 			Лабораторная работа 1

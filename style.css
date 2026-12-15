@@ -37,13 +37,9 @@ h2 {
 }
 
 h3 {
-    margin: 0 auto;
+    margin: 1.2rem 0 0.6rem;
     font-size: 1.1rem;
     font-weight: 600;
-}
-
-h4 {
-    margin: 0 auto;
 }
 
 p {
@@ -112,6 +108,10 @@ body > ul li a:hover,
     color: var(--muted);
     font-size: 0.85rem;
     font-weight: normal;
+}
+
+.second-title__lab, .third-title__lab {
+    text-align: center;
 }
 
 /* Формы и кнопки */
