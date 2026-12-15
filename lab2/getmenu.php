@@ -48,6 +48,7 @@ $leftMenu = [
 			padding: 5px;
 		}
 	</style>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Меню</h1>

@@ -21,6 +21,7 @@ $leftMenu = [
 			padding: 0;
 		}
 	</style>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Меню</h1>

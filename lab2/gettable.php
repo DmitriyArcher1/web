@@ -49,6 +49,7 @@ function getTable(int $cols = 5, int $rows = 5, string $color = 'yellow'): int
 			border: 1px solid black;
 		}
 	</style>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Таблица умножения</h1>

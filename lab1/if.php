@@ -7,6 +7,7 @@ $age = 25;
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Конструкции if-elseif-else</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Конструкции if-elseif-else</h1>

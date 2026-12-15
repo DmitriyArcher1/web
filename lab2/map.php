@@ -27,6 +27,7 @@ $squared = map($numbers, fn(int $n): int => $n ** 2);
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Функция map</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Функция map</h1>

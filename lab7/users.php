@@ -25,7 +25,18 @@ function autoloadClasses(string $className): void
 }
 
 spl_autoload_register('autoloadClasses');
-
+?>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пользователи</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<h1>Пользователи</h1>
+<?php
 $user1 = new User('Иван Иванов', 'ivan', 'pass1');
 $user2 = new User('Петр Петров', 'petr', 'pass2');
 $user3 = new User('Анна Смирнова', 'anna', 'pass3');
@@ -39,3 +50,6 @@ echo '<br>';
 
 $user = new SuperUser('Администратор', 'admin', 'adminpass', 'administrator');
 $user->showInfo();
+?>
+</body>
+</html>

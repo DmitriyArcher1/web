@@ -13,6 +13,7 @@ include('savepage.inc.php');
 <head>
 	<meta charset="utf-8">
 	<title>Страница 1</title>
+<link rel="stylesheet" href="../../style.css">
 </head>
 <body>
 

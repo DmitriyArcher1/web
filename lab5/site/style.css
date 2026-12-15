@@ -121,5 +121,42 @@ td {
 }
 
 th {
-	background-color: yellow;
+	background-color: #f2f2f2;
+}
+
+/* Формы и кнопки */
+form {
+    margin: 10px 0;
+    padding: 10px 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="color"],
+select,
+textarea {
+    max-width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #222222;
+    font: inherit;
+}
+
+button,
+input[type="submit"] {
+    padding: 8px 16px;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    background: #333333;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: #555555;
 }

@@ -13,6 +13,7 @@
         a { display: block; padding: 12px 20px; background: #f0f0f0; border-radius: 6px; text-decoration: none; color: #333; transition: background 0.2s; }
         a:hover { background: #d0d0d0; }
     </style>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <h1>Лабораторная работа 7</h1>

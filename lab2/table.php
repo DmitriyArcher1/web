@@ -25,6 +25,7 @@ $rows = 6;
 			background-color: yellow;
 		}
 	</style>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Таблица умножения</h1>

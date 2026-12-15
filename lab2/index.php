@@ -34,6 +34,7 @@
 			background: #d0d0d0;
 		}
 	</style>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Лабораторная работа 2</h1>

@@ -45,6 +45,7 @@ $fileSize = is_file($dataFile) ? (int) filesize($dataFile) : 0;
 <head>
     <meta charset="utf-8">
     <title>Работа с файлами</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 

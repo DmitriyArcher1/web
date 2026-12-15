@@ -57,6 +57,7 @@ mysqli_close($link);
         .message { margin: 15px 0; padding: 12px; background: #f5f5f5; border-radius: 6px; }
         .message small { color: #666; }
     </style>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <div class="wrapper">

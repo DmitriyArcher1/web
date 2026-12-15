@@ -26,6 +26,7 @@ $validEmail = filter_var($email, FILTER_VALIDATE_EMAIL) !== false;
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Использование функций обработки строк</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 	<h1>Использование функций обработки строк</h1>

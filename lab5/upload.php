@@ -64,6 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="utf-8">
     <title>Загрузка файла на сервер</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 

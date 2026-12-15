@@ -61,6 +61,7 @@ if ($items !== false) {
             word-break: break-word;
         }
     </style>
+<link rel="stylesheet" href="../../style.css">
 </head>
 <body>
 
