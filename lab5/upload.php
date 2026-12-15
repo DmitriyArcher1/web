@@ -27,31 +27,55 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $message = $errors[$code] ?? 'Ошибка загрузки файла.';
     } elseif ((int) ($file['size'] ?? 0) > 5 * 1024 * 1024) {
         $message = 'Размер файла не должен превышать 5 МБ.';
+    } elseif (!is_uploaded_file((string) ($file['tmp_name'] ?? ''))) {
+        $message = 'Некорректный временный файл.';
     } else {
+        $tmpName = (string) $file['tmp_name'];
         $originalName = basename((string) ($file['name'] ?? ''));
-        $extension = strtolower(pathinfo($originalName, PATHINFO_EXTENSION));
-        $allowed = ['jpg', 'jpeg', 'png', 'gif', 'webp'];
 
-        if (!in_array($extension, $allowed, true)) {
+        $allowedMime = [
+            'image/jpeg' => 'jpg',
+            'image/png' => 'png',
+            'image/gif' => 'gif',
+            'image/webp' => 'webp',
+        ];
+        $allowedImageTypes = [
+            IMAGETYPE_JPEG => 'jpg',
+            IMAGETYPE_PNG => 'png',
+            IMAGETYPE_GIF => 'gif',
+            IMAGETYPE_WEBP => 'webp',
+        ];
+
+        $finfo = finfo_open(FILEINFO_MIME_TYPE);
+        $mime = $finfo !== false ? (string) finfo_file($finfo, $tmpName) : '';
+        if ($finfo !== false) {
+            finfo_close($finfo);
+        }
+
+        $imageInfo = @getimagesize($tmpName);
+        $imageType = is_array($imageInfo) ? (int) ($imageInfo[2] ?? 0) : 0;
+
+        if (!isset($allowedMime[$mime]) || !isset($allowedImageTypes[$imageType])) {
             $message = 'Можно загружать только изображения (jpg, jpeg, png, gif, webp).';
-        } elseif (!is_uploaded_file((string) $file['tmp_name'])) {
-            $message = 'Некорректный временный файл.';
         } else {
-            $safeName = preg_replace('/[^A-Za-z0-9._-]/', '_', $originalName);
+            $extension = $allowedImageTypes[$imageType];
+            $baseName = pathinfo($originalName, PATHINFO_FILENAME);
+            $safeName = preg_replace('/[^A-Za-z0-9._-]/', '_', $baseName);
             if ($safeName === null || $safeName === '' || $safeName === '.' || $safeName === '..') {
-                $safeName = 'image.' . $extension;
+                $safeName = 'image';
             }
-            $destination = $uploadDir . '/' . $safeName;
+            $fileName = $safeName . '.' . $extension;
+            $destination = $uploadDir . '/' . $fileName;
+
             if (file_exists($destination)) {
-                $baseName = pathinfo($safeName, PATHINFO_FILENAME);
-                $safeName = $baseName . '_' . date('YmdHis') . '.' . $extension;
-                $destination = $uploadDir . '/' . $safeName;
+                $fileName = $safeName . '_' . date('YmdHis') . '.' . $extension;
+                $destination = $uploadDir . '/' . $fileName;
             }
 
-            if (move_uploaded_file((string) $file['tmp_name'], $destination)) {
-                $encodedName = rawurlencode($safeName);
+            if (move_uploaded_file($tmpName, $destination)) {
+                $encodedName = rawurlencode($fileName);
                 $message = 'Файл успешно загружен: <a href="upload/' . $encodedName . '">'
-                    . htmlspecialchars($safeName, ENT_QUOTES, 'UTF-8') . '</a>';
+                    . htmlspecialchars($fileName, ENT_QUOTES, 'UTF-8') . '</a>';
             } else {
                 $message = 'Не удалось переместить загруженный файл.';
             }

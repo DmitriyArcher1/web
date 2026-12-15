@@ -39,7 +39,7 @@ $color = $color ? $color : '#ffff00';
 <br>
 <!-- Таблица -->
 <?php
-getTable($cols, $rows, $color);
+drawTable($cols, $rows, $color);
 ?>
 <!-- Таблица -->
 <!-- Область основного контента -->

@@ -11,11 +11,10 @@
 	<h1>Цикл while</h1>
 	<?php
 
-	$i = 1;
-	while ($i <= 50) {
-		if ($i % 2 !== 0) {
-			echo $i . '<br>';
-		}
+	$var = 'ПРИВЕТ';
+	$i = 0;
+	while ($i < mb_strlen($var, 'UTF-8')) {
+		echo mb_substr($var, $i, 1, 'UTF-8') . '<br>';
 		$i++;
 	}
 	?>

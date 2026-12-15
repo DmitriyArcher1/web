@@ -14,6 +14,12 @@ $code = '<?=$login?>';
 	$login = trim($login);
 	$login = strtolower($login);
 
+	/**
+	 * Проверяет надёжность пароля.
+	 *
+	 * @param string $password Проверяемый пароль
+	 * @return bool true, если пароль содержит не менее 7 символов, заглавную и строчную латинские буквы и цифру
+	 */
 	function checkPasswordStrength(string $password): bool {
 		
 		if (strlen($password) < 7) {

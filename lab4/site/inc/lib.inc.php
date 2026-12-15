@@ -30,6 +30,19 @@ declare(strict_types=1);
     }
 
     /**
+     * Выводит таблицу умножения заданного размера и цвета.
+     *
+     * @param int $cols Количество столбцов
+     * @param int $rows Количество строк
+     * @param string $color Цвет первой строки и столбца
+     *
+     * @return int Количество вызовов функции
+     */
+    function drawTable(int $cols = 10, int $rows = 10, string $color = '#ffff00'): int {
+        return getTable($cols, $rows, $color);
+    }
+
+    /**
      * Вызывает меню
      * @param array $menu массив, содержащий структуру меню
      * @param bool $vertical указывает, будет ли отсортировано меню по вертикали или нет (по умолчанию true)

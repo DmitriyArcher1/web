@@ -18,32 +18,33 @@ $num2 = null;
 $operator = "+";
 $result = null;
 
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $num1 = (int)$_POST["num1"];
-    $num2 = (int)$_POST["num2"];
-    $operator = strip_tags($_POST["operator"]);
-}
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+    $rawNum1 = trim(strip_tags((string) ($_POST["num1"] ?? "")));
+    $rawNum2 = trim(strip_tags((string) ($_POST["num2"] ?? "")));
+    $operator = trim(strip_tags((string) ($_POST["operator"] ?? "+")));
 
-    if (!is_null($num1) && !is_null($num2)) {
-        if ($operator == "+") {
-            $result = $num1 + $num2;
-        }
-        if ($operator == "-") {
-            $result = $num1 - $num2;
-        }
-        if ($operator == "*") {
-            $result = $num1 * $num2;
-        }
-        if ($operator == "/") {
-            if ($num2 == 0){
-                $result = "На ноль делить нельзя <br>";
-            } else {
-                $result = $num1 / $num2;
-            }
+    if (!is_numeric($rawNum1) || !is_numeric($rawNum2)) {
+        $result = "Введите корректные числа";
+    } elseif (!in_array($operator, ["+", "-", "*", "/"], true)) {
+        $result = "Неизвестный оператор";
+    } else {
+        $num1 = (float) $rawNum1;
+        $num2 = (float) $rawNum2;
+        if ($operator === "+") {
+            $result = (string) ($num1 + $num2);
+        } elseif ($operator === "-") {
+            $result = (string) ($num1 - $num2);
+        } elseif ($operator === "*") {
+            $result = (string) ($num1 * $num2);
+        } elseif ($num2 == 0.0) {
+            $result = "На ноль делить нельзя";
+        } else {
+            $result = (string) ($num1 / $num2);
         }
     }
+}
 if ($result !== null) {
-    echo $result . "<br>";
+    echo htmlspecialchars((string) $result, ENT_QUOTES, "UTF-8") . "<br>";
 }
 ?>
 

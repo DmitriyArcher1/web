@@ -1,5 +1,5 @@
 <?php
-$day = date('2');
+$day = date('N');
 ?>
 <!DOCTYPE html>
 <html lang="ru">
