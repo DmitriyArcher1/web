@@ -1,4 +1,5 @@
 <?php
+declare(strict_types=1);
     $now = time();
     echo $now . "<br>";
     
@@ -53,7 +54,7 @@
     $nextBirthday = new DateTime();
     $nextBirthday->setTimestamp($birthday);
 
-    $nextBirthday->setDate($today->format('Y'), $nextBirthday->format('m'), $nextBirthday->format('d'));
+    $nextBirthday->setDate((int)$today->format('Y'), (int)$nextBirthday->format('m'), (int)$nextBirthday->format('d'));
 
     if ($today > $nextBirthday) {
         $nextBirthday->modify('+1 year');

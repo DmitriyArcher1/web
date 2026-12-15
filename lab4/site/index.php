@@ -1,9 +1,10 @@
 <?php
-require_once 'inc/lib.inc.php';
-require_once 'inc/data.inc.php';
+declare(strict_types=1);
+require_once __DIR__ . '/inc/lib.inc.php';
+require_once __DIR__ . '/inc/data.inc.php';
 
 // Определение приветствия в зависимости от текущего часа (Задание II из лаб. №3)
-$hour = (int) strftime('%H'); // или date('G')
+$hour = (int) date('G');
 $welcome = 'Доброй ночи';
 if ($hour >= 6 && $hour < 12) {
     $welcome = 'Доброе утро';

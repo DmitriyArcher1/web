@@ -15,6 +15,7 @@
 $num1 = null;
 $num2 = null;
 $operator = "+";
+$result = null;
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $num1 = (int)$_POST["num1"];
@@ -40,7 +41,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             }
         }
     }
+if ($result !== null) {
     echo $result . "<br>";
+}
 ?>
 
 <form action="<?php echo $_SERVER['PHP_SELF']; ?>" method="post">
