@@ -76,6 +76,10 @@
 			Лабораторная работа 7
 			<small>Объектно-ориентированное программирование</small>
 		</a>
+		<a class="lab-card" href="lab8/index.php">
+			Лабораторная работа 8
+			<small>Гостевая книга на MySQL</small>
+		</a>
 	</div>
 </body>
 </html>
