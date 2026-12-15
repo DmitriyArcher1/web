@@ -1,6 +1,9 @@
 <?php
 declare(strict_types=1);
 
+if (!is_file(__DIR__ . '/config.php')) {
+    die('Файл lab8/config.php не найден. Создайте его на сервере по образцу config-sample.php и укажите данные подключения к БД.');
+}
 require_once __DIR__ . '/config.php';
 
 mysqli_report(MYSQLI_REPORT_OFF);
