@@ -21,7 +21,7 @@
 		<li><a href="string.php">Обработка строк (string.php)</a></li>
 		<li><a href="constants.php">Константы PHP (constants.php)</a></li>
 		<li><a href="functions.php">Функции модулей PHP (functions.php)</a></li>
-		<li><a href="../site/index.php">Макет сайта</a></li>
+		<li><a href="site/index.php">Макет сайта</a></li>
 		<li><a href="../index.php">Все лабораторные работы</a></li>
 	</ul>
 </body>
