@@ -11,7 +11,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $num2 = trim(strip_tags((string) ($_POST['num2'] ?? '')));
     $operator = trim(strip_tags((string) ($_POST['operator'] ?? '+')));
 
-    if (!is_numeric($num1) || !is_numeric($num2)) {
+    if (preg_match('/^-?\d+(?:\.\d+)?$/', $num1) !== 1 || preg_match('/^-?\d+(?:\.\d+)?$/', $num2) !== 1) {
         $error = 'Введите корректные числа.';
     } elseif (!in_array($operator, ['+', '-', '*', '/'], true)) {
         $error = 'Неизвестный оператор.';
@@ -36,7 +36,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <form action="<?= htmlspecialchars((string) ($_SERVER['REQUEST_URI'] ?? ''), ENT_QUOTES, 'UTF-8') ?>" method="post">
     <label>Число 1:</label>
     <br>
-    <input name="num1" type="text" value="<?= htmlspecialchars($num1, ENT_QUOTES, 'UTF-8') ?>" required>
+    <input name="num1" type="number" step="any" inputmode="decimal" value="<?= htmlspecialchars($num1, ENT_QUOTES, 'UTF-8') ?>" required>
     <br>
     <label>Оператор:</label>
     <br>
@@ -49,7 +49,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <br>
     <label>Число 2:</label>
     <br>
-    <input name="num2" type="text" value="<?= htmlspecialchars($num2, ENT_QUOTES, 'UTF-8') ?>" required>
+    <input name="num2" type="number" step="any" inputmode="decimal" value="<?= htmlspecialchars($num2, ENT_QUOTES, 'UTF-8') ?>" required>
     <br>
     <br>
     <input type="submit" value="Считать">
