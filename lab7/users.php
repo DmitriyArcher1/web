@@ -32,6 +32,7 @@ spl_autoload_register('autoloadClasses');
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Пользователи</title>
+    <link rel="icon" href="data:,">
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -50,6 +51,9 @@ echo '<br>';
 
 $user = new SuperUser('Администратор', 'admin', 'adminpass', 'administrator');
 $user->showInfo();
+
+// Явно удаляем объекты до закрытия HTML, чтобы деструкторы не выводили текст после </html>
+unset($user1, $user2, $user3, $user);
 ?>
 </body>
 </html>

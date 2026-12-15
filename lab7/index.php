@@ -19,7 +19,8 @@
     <h1>Лабораторная работа 7</h1>
     <ul>
         <li><a href="users.php">Пользователи (users.php)</a></li>
-        <li><a href="diagram.puml">Диаграмма классов (diagram.puml)</a></li>
+        <li>Диаграмма классов (diagram.puml)</li>
+        <img src="https://www.plantuml.com/plantuml/png/hOyz3u8m443t_eeR8MhYx8GZCt4cbPxOs0_INiLe_EzUm0veucItlhk-l5QHPA1aZOWNxGOPf8NEo1ZtH44V4s7TUTVeEy9MY6a2XuW17WBuh9oq23k8lEpw6HdVQxTacu7VZJweZzMsPJc3r56nCAqXM_Bzor3EYdZsO-rElYXvSlLQPRF2jxWKprpUf073b8ytGgUMVmdUuFy26MNXxrwkgxWbMVC2" alt="">
     </ul>
 </body>
 </html>
