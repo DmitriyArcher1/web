@@ -1,9 +1,10 @@
 <?php
+declare(strict_types=1);
 
 $login = ' User ';
 $password = 'megaP@ssw0rd';
-$name = 'иван';
-$email = 'ivan@petrov.ru';
+$name = 'Дмитрий';
+$email = 'dmitriy@selin.ru';
 $code = '<?=$login?>';
 
 ?>

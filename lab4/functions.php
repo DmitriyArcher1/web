@@ -1,4 +1,5 @@
 <?php
+declare(strict_types=1);
 echo "<h1>Загруженные модули</h1>\n";
 
 $extensions = get_loaded_extensions();
