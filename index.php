@@ -64,6 +64,18 @@
 			Лабораторная работа 4
 			<small>Обработка форм</small>
 		</a>
+		<a class="lab-card" href="lab5/index.php">
+			Лабораторная работа 5
+			<small>Файлы, загрузка, каталоги, e-mail</small>
+		</a>
+		<a class="lab-card" href="lab6/index.php">
+			Лабораторная работа 6
+			<small>HTTP: cookie, сессии</small>
+		</a>
+		<a class="lab-card" href="lab7/index.php">
+			Лабораторная работа 7
+			<small>Объектно-ориентированное программирование</small>
+		</a>
 	</div>
 </body>
 </html>
