@@ -3,7 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Лабораторная работа 1</title>
+	<title>Лабораторные работы по PHP</title>
 	<style>
 		body {
 			font-family: Arial, sans-serif;
@@ -14,37 +14,48 @@
 		h1 {
 			text-align: center;
 		}
-		ul {
-			list-style: none;
-			padding: 0;
+		.labs {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 20px;
+			margin-top: 30px;
 		}
-		li {
-			margin: 10px 0;
-		}
-		a {
+		.lab-card {
 			display: block;
-			padding: 12px 20px;
+			padding: 40px 20px;
 			background: #f0f0f0;
-			border-radius: 6px;
+			border-radius: 8px;
+			text-align: center;
 			text-decoration: none;
 			color: #333;
-			transition: background 0.2s;
+			font-size: 1.2em;
+			font-weight: bold;
+			transition: background 0.2s, transform 0.1s;
 		}
-		a:hover {
-			background: #d0d0d0;
+		.lab-card:hover {
+			background: #e0e0e0;
+			transform: scale(1.03);
+		}
+		.lab-card small {
+			display: block;
+			font-weight: normal;
+			font-size: 0.8em;
+			margin-top: 8px;
+			color: #666;
 		}
 	</style>
 </head>
 <body>
-	<h1>Лабораторная работа 1</h1>
-	<ul>
-		<li><a href="lab1/vars.php">Переменные и вывод (vars.php)</a></li>
-		<li><a href="lab1/if.php">Конструкции if-elseif-else (if.php)</a></li>
-		<li><a href="lab1/switch.php">Конструкция switch (switch.php)</a></li>
-		<li><a href="lab1/match.php">Конструкция match (match.php)</a></li>
-		<li><a href="lab1/constant.php">Константы (constant.php)</a></li>
-		<li><a href="lab1/array.php">Массивы (array.php)</a></li>
-		<li><a href="lab1/phpinfo.php">Информация о PHP (phpinfo.php)</a></li>
-	</ul>
+	<h1>Лабораторные работы по PHP</h1>
+	<div class="labs">
+		<a class="lab-card" href="lab1/index.php">
+			Лабораторная работа 1
+			<small>Переменные, if-else, switch, константы, массивы</small>
+		</a>
+		<a class="lab-card" href="lab2/index.php">
+			Лабораторная работа 2
+			<small>Циклы, таблицы, меню, функции, map</small>
+		</a>
+	</div>
 </body>
 </html>
