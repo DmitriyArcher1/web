@@ -12,7 +12,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($subject === '' || $body === '') {
         $status = 'Заполните тему и содержание письма.';
     } else {
-        $to = 'dmitriy@selin.ru';
+        $to = 'd.kartrajt@gmail.com';
         $headers = "MIME-Version: 1.0\r\n"
             . "Content-Type: text/plain; charset=UTF-8\r\n"
             . "From: admin@center.ogu\r\n"
