@@ -2,7 +2,7 @@
     $now = time();
     echo $now . "<br>";
     
-    $birthday = mktime(0, 0, 0, 6, 24, 2006);
+    $birthday = mktime(0, 0, 0, 2, 22, 2007);
     echo $birthday . "<br>";
     
     $hour = getdate();
